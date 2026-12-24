@@ -2,8 +2,8 @@
 int main()
 {
 
-float x1 = 95; // Maths marks
-float x2 = 95 ; // Physics marks      
+float x1 = 95;    // Maths marks
+float x2 = 95 ;   // Physics marks      
 float x3 = 98 ;   // English marks
 float x4 = 98;    // Chemistry marks
 float x5 = 97;    // Biology marks
@@ -14,4 +14,4 @@ printf("The percentage of the marks is : %f\n",percentage);
 
 
     return 0;
-}
+} 
